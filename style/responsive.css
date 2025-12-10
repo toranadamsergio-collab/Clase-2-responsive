@@ -1,0 +1,21 @@
+@media only screen and (min-width: 1080px) {
+    
+
+    body {
+         background: linear-gradient(rgba(0, 0, 0, 0.653), rgba(0, 0, 0, 0.653)),
+              url('https://media.gq.com.mx/photos/607611086a76594568bc128c/16:9/w_1920,c_limit/4:20-1221745849.jpg');
+       
+    }
+
+    main {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+       
+
+    }
+
+    .kush{
+        width: 24%;
+        }
+}
